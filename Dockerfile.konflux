@@ -1,4 +1,4 @@
-FROM registry.redhat.io/ubi9/python-312@sha256:558341c02c51ee12820185b203edaa953f18d1c2ac4426947547edd9cea44ff0
+FROM registry.redhat.io/ubi9/python-312@sha256:808aa8b97c56ff055beafc58f3bb37557ec422f97dcb78740434c04586d829a7
 
 WORKDIR /usr/local/src/kfp/components
 
